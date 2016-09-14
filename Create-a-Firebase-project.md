@@ -15,7 +15,7 @@ For now, anyone is free to use my configured authentication for viewing the deve
 1. Check out the Firebase android setup [guide](https://firebase.google.com/docs/android/setup)
     - this will guide you through creating your Firebase application, and generating your own `google-services.json` file
     - you can ignore the full android setup and using google-services, unless that's what you need for your project! All you really need to get the appserver up and running is the configuration properties from `google-services.json`
-3. Update `src/main/resources/application.yml` to reflect your own project details for firebase.
+1. Update `src/main/resources/application.yml` to reflect your own project details for firebase.
 
 ## Upcoming process changes
 
